@@ -13,7 +13,6 @@
 - [ayaanthedev/PatternSpy](https://github.com/ayaanthedev/PatternSpy) - 
 - [mufafa9/Iran-war-anaylizer](https://github.com/mufafa9/Iran-war-anaylizer) - 
 - [ayaanthedev/Anti-OverThinking](https://github.com/ayaanthedev/Anti-OverThinking) - 
-- [ayaanthedev/lunar-phase](https://github.com/ayaanthedev/lunar-phase) - 
 ### 🌱 My latest projects
 
 - [ayaanthedev/PatternSpy](https://github.com/ayaanthedev/PatternSpy) - 
